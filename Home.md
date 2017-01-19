@@ -1,6 +1,6 @@
 Welcome to the robot_code wiki!
 
-Links from your commits to TrumpetDude's repository:
+Links from your commits to [TrumpetDude's Repository](https://github.com/TrumpetDude/6357-Autonomous-Code):
 
 [Classes Planning](https://docs.google.com/document/d/1SMTeD3Mu6Nx9pqX13UHH5z_WuUquXCl8EF_o1LFUdgM/edit?usp=sharing)
 
